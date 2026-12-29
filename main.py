@@ -6,6 +6,12 @@ LINE = (
     "buttered pan, flip when bubbles pop and edges set; never press it."
 )
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(LINE)
+def main() -> None:
+    assert len(LINE) <= 200, len(LINE)
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
